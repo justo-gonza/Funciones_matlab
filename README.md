@@ -128,22 +128,5 @@ Script interactivo que, dado el radio del cilindro `a`, el parámetro `b` (o la 
 2. Aplica la transformación de Joukowski para obtener el perfil.
 3. Grafica ambos y calcula circulación, sustentación y coeficiente de sustentación para `U = 120 km/h`.
 
----
-
-## Uso
-
-```matlab
-% Clonar el repositorio y, desde Octave/MATLAB:
-cd ruta/al/repositorio
-addpath(pwd)
-```
-
 Cada archivo tiene en su cabecera la descripción de parámetros y un ejemplo de entrada.
 
-## Autores
-
-- Reinoso, Ramiro
-- Gonzalez, Justo Manuel
-- Verna, Juan Martín
-- Sorarrain, Juan Cruz
-- Larrañaga, Juan Cruz
