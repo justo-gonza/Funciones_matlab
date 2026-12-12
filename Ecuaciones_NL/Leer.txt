@@ -1,0 +1,5 @@
+Newton raphson es muchisimo mas rapido, pero tiene mas condiciones 
+f' no puede ser cero 
+f'' tiene q ser continua 
+
+en cambio biseccion SIEMPRE da algo 

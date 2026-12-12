@@ -1,0 +1,5 @@
+Conviene usar el metodo implicito porque no tiene restriccion con el h
+El metodo explícito es mas simple, pero si h<0.5 se rompe
+
+En el implicito va cualquiera 
+En el explicito mientras menor el h, mejor 
